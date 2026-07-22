@@ -7,7 +7,7 @@ technischen Kenntnisse sowie ausgewählte berufliche und persönliche Projekte.
 
 ## Live-Demo
 
-[Portfolio ansehen](https://kinanashkar.github.io/kinanPortfolio_1/)
+[Portfolio ansehen](https://kinanashkar.github.io/Portfolio_Project/)
 
 ## Technologien
 
