@@ -27,6 +27,8 @@ technischen Kenntnisse sowie ausgewählte berufliche und persönliche Projekte.
 Mitarbeit an der Umsetzung einer responsiven Unternehmenswebsite mit
 WordPress, Oxygen Builder, HTML, CSS und JavaScript.
 
+[rotec-lichtkuppeln.de ansehen](https://www.rotec-lichtkuppeln.de/)
+
 ### rotec-profishop.de
 
 Mitarbeit an der Gestaltung und technischen Umsetzung eines responsiven
