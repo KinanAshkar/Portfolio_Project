@@ -15,6 +15,7 @@ technischen Kenntnisse sowie ausgewählte berufliche und persönliche Projekte.
 - CSS3
 - JavaScript
 - Responsive Web Design
+- React
 - WordPress
 - Oxygen Builder
 - WooCommerce
@@ -38,9 +39,41 @@ Online-Shops für die rotec Berlin Metalltechnik GmbH.
 
 ## Persönliche Projekte
 
-- Team – React-Anwendung
-- Download File
-- Product Inventory Manager
+### JobTrackr
+
+Responsive Job-Application-Tracker mit CRUD-Funktionen, Suche,
+Statusfiltern, Statistiken, localStorage und modernen Animationen,
+entwickelt mit HTML, CSS und JavaScript.
+
+[Live-Demo](https://kinanashkar.github.io/JobTrackr/)
+
+### NatureInMotion
+
+Responsiver Fullscreen-Nature-Slider mit fließenden Übergängen,
+animierten Inhalten, Tastaturnavigation und barrierearmen Interaktionen
+mit Swiper.js.
+
+[Live-Demo](https://kinanashkar.github.io/NatureInMotion/)
+
+### Team
+
+Responsive Team-Präsentationsanwendung, umgesetzt mit React.
+
+[Live-Demo](https://kinanashkar.github.io/Team/)
+
+### Product Inventory Manager
+
+CRUD-Webanwendung zur Verwaltung von Produkten mit dauerhafter
+Speicherung im Browser.
+
+[Live-Demo](https://kinanashkar.github.io/Product_Inventory_Manager/)
+
+### Download File
+
+Responsive Webanwendung zum Herunterladen von Dateien mit einer klaren
+Benutzeroberfläche, entwickelt mit JavaScript.
+
+[Live-Demo](https://kinanashkar.github.io/DownloadFile/)
 
 ## Funktionen des Portfolios
 
