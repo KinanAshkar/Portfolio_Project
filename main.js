@@ -241,9 +241,44 @@ function updateTopButton() {
   topBtn.tabIndex = isVisible ? 0 : -1;
 }
 
+function updateActiveSection() {
+  const offset = getHeaderOffset() + 5;
+  let activeLink = navLinks[0];
+  let closestTop = -Infinity;
+
+  navLinks.forEach((link) => {
+    const target = getInternalTarget(
+      link.getAttribute("href")
+    );
+
+    if (!target) return;
+
+    const top = target.getBoundingClientRect().top;
+
+    if (top <= offset && top > closestTop) {
+      closestTop = top;
+      activeLink = link;
+    }
+  });
+
+  const isAtBottom =
+    window.scrollY > 0 &&
+    window.scrollY + window.innerHeight >=
+      document.documentElement.scrollHeight - 5;
+
+  if (isAtBottom) {
+    activeLink = navLinks[navLinks.length - 1];
+  }
+
+  if (activeLink && !activeLink.classList.contains("active")) {
+    setActiveLink(activeLink);
+  }
+}
+
 function handleScroll() {
   updateHeader();
   updateTopButton();
+  updateActiveSection();
 }
 
 window.addEventListener("scroll", handleScroll, { passive: true });
