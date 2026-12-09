@@ -10,7 +10,7 @@ const navLinks = document.querySelectorAll(".nav-menu a");
 const internalLinks = document.querySelectorAll('a[href^="#"]');
 const revealElements = document.querySelectorAll(".reveal");
 
-const desktopMediaQuery = window.matchMedia("(min-width: 801px)");
+const desktopMediaQuery = window.matchMedia("(min-width: 961px)");
 const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 let resizeTimer = null;
